@@ -1,4 +1,4 @@
-# Agentic Web Ready
+# AI Ready Web Toolkit
 
 Skill open source, independente, para desenvolver e auditar sites, landing pages, SaaS e e-commerces preparados para busca, inteligência artificial e agentes. Não é uma certificação nem produto oficial da OpenAI, Anthropic ou Google.
 
