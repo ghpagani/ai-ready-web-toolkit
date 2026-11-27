@@ -1,4 +1,4 @@
-# Agentic Web Ready
+# AI Ready Web Toolkit
 
 An open-source Agent Skill for building web projects that are discoverable by search and AI, accessible to legitimate agents, and prepared for relevant commerce integrations. Independent project — not affiliated with or certified by OpenAI, Anthropic or Google.
 
