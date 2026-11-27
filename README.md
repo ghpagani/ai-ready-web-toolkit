@@ -38,17 +38,17 @@ For personal installation use `~/.agents/skills/` (Codex) or `~/.claude/skills/`
 
 ### Marketplace installation (after publishing to GitHub)
 
-Replace `YOUR-USERNAME/agentic-web-ready` with the actual repository. Claude Code:
+Replace `ghpagani/ai-ready-web-toolkit` with the actual repository. Claude Code:
 
 ```text
-/plugin marketplace add YOUR-USERNAME/agentic-web-ready
+/plugin marketplace add ghpagani/ai-ready-web-toolkit
 /plugin install agentic-web-ready@agentic-web-ready-marketplace
 ```
 
 Codex CLI:
 
 ```bash
-codex plugin marketplace add YOUR-USERNAME/agentic-web-ready
+codex plugin marketplace add ghpagani/ai-ready-web-toolkit
 ```
 
 Then choose the plugin from the marketplace in the ChatGPT desktop/Codex plugin interface when supported. The included marketplace manifests use documented layouts; actual install must be tested in the relevant host. If discovery fails, use standalone skill copy above.
@@ -81,7 +81,7 @@ Create a new public repository called `agentic-web-ready`. Unzip the repository 
 git init -b main
 git add .
 git commit -m "Initial release: Agentic Web Ready v0.1.0"
-git remote add origin https://github.com/YOUR-USERNAME/agentic-web-ready.git
+git remote add origin https://github.com/ghpagani/ai-ready-web-toolkit.git
 git push -u origin main
 ```
 
