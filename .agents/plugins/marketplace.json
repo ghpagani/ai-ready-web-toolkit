@@ -1,0 +1,16 @@
+{
+  "name": "agentic-web-ready-marketplace",
+  "plugins": [
+    {
+      "name": "agentic-web-ready",
+      "source": {
+        "source": "local",
+        "path": "./plugins/agentic-web-ready"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      }
+    }
+  ]
+}

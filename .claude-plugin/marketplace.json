@@ -1,0 +1,13 @@
+{
+  "name": "agentic-web-ready-marketplace",
+  "owner": {
+    "name": "Agentic Web Ready contributors"
+  },
+  "plugins": [
+    {
+      "name": "agentic-web-ready",
+      "source": "./plugins/agentic-web-ready",
+      "description": "Audit and build AI-discoverable, agent-accessible and commerce-ready web projects."
+    }
+  ]
+}
